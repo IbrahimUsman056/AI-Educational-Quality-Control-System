@@ -1,0 +1,9 @@
+Project development plan
+Stage	                What we'll build
+1. Dataset review       Inspect columns, records, missing values and data types
+2. System design	    Decide how the modules connect and what each one does
+3. Data preprocessing	Handle missing values, remove unnecessary columns and prepare data
+4. Data analysis (EDA)	Explore attendance, marks, grades and student behavior
+5. Train/test AI model	Train a Decision Tree and compare it with a Random Forest
+6. Quality rules	    Create understandable IF–THEN alerts
+7. Streamlit dashboard	Combine predictions, charts, alerts and recommendations
